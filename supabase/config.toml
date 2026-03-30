@@ -1,0 +1,18 @@
+# Supabase local development config
+# Run: npx supabase start
+# Then: npx supabase db push
+
+[api]
+port = 54321
+
+[db]
+port = 54322
+
+[studio]
+port = 54323
+
+[inbucket]
+port = 54324
+
+[functions]
+# Edge functions are deployed from supabase/functions/
